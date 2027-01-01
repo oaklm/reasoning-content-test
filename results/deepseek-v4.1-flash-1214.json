@@ -1,0 +1,63 @@
+{
+  "date": "2027-01-01",
+  "baseUrl": "https://api.oaklm.com/v1",
+  "steps": 6,
+  "results": [
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "effort": "default",
+      "steps": 6,
+      "result": "right",
+      "answer": "77"
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "steps": 6,
+      "result": "right",
+      "answer": "77"
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "effort": "default",
+      "steps": 6,
+      "result": "right",
+      "answer": "77"
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "steps": 6,
+      "result": "right",
+      "answer": "77"
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "effort": "default",
+      "steps": 6,
+      "result": "right",
+      "answer": "77"
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "steps": 6,
+      "result": "right",
+      "answer": "77"
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "effort": "default",
+      "steps": 6,
+      "result": "right",
+      "answer": "77"
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "effort": "high",
+      "steps": 6,
+      "result": "right",
+      "answer": "77"
+    }
+  ]
+}

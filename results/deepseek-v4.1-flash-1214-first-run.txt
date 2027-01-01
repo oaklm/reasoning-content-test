@@ -1,0 +1,12 @@
+First run on 1 January 2027, before the script stored the answers. One of the eight sums was wrong.
+
+deepseek-v4.1-flash-1214  effort default  6 tool steps  right
+deepseek-v4.1-flash-1214  effort high  6 tool steps  right
+deepseek-v4.1-flash-1214  effort default  6 tool steps  right
+deepseek-v4.1-flash-1214  effort high  6 tool steps  right
+deepseek-v4.1-flash-1214  effort default  6 tool steps  right
+deepseek-v4.1-flash-1214  effort high  6 tool steps  wrong
+deepseek-v4.1-flash-1214  effort default  6 tool steps  right
+deepseek-v4.1-flash-1214  effort high  6 tool steps  right
+
+7 of 8 chats reached the right answer. No answer asked for reasoning_content.

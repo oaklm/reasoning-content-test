@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-01",
+  "baseUrl": "https://api.oaklm.com/v1",
+  "steps": 6,
+  "results": [
+    {
+      "model": "glm-5.3",
+      "effort": "default",
+      "steps": 6,
+      "result": "right",
+      "answer": "77"
+    },
+    {
+      "model": "glm-5.3",
+      "effort": "high",
+      "steps": 6,
+      "result": "right",
+      "answer": "77"
+    },
+    {
+      "model": "glm-5.3",
+      "effort": "default",
+      "steps": 6,
+      "result": "right",
+      "answer": "77"
+    },
+    {
+      "model": "glm-5.3",
+      "effort": "high",
+      "steps": 6,
+      "result": "right",
+      "answer": "77"
+    }
+  ]
+}

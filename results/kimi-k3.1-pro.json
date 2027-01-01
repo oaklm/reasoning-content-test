@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-01",
+  "baseUrl": "https://api.oaklm.com/v1",
+  "steps": 6,
+  "results": [
+    {
+      "model": "kimi-k3.1-pro",
+      "effort": "default",
+      "steps": 6,
+      "result": "right",
+      "answer": "77"
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "effort": "high",
+      "steps": 6,
+      "result": "right",
+      "answer": "77"
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "effort": "default",
+      "steps": 6,
+      "result": "right",
+      "answer": "77"
+    }
+  ]
+}
